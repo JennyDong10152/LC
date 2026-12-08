@@ -7,7 +7,7 @@ class Solution:
             mid = left + (right - left) // 2
             midV = nums[mid]
             if midV <= nums[right]:
-                right = mid 
+                right = mid
             else:
                 left = mid + 1
         return nums[left]

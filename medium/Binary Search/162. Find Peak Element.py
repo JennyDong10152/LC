@@ -5,7 +5,8 @@ class Solution:
 
         while left < right:
             mid = left + (right - left) // 2
-            if nums[mid] > nums[mid+1]:
+            midV = nums[mid]
+            if midV > nums[mid+1]:
                 right = mid
             else:
                 left = mid + 1
