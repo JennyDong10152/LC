@@ -1,8 +1,8 @@
 class Solution:
-    def search(self, nums: List[int], target: int) -> bool:
+    def search(self, nums: list[int], target: int) -> bool:
         left = 0
         right = len(nums) - 1
-
+        
         while left <= right:
             mid = left + (right - left) // 2
             midV = nums[mid]
