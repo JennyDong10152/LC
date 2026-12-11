@@ -9,14 +9,14 @@ class Solution:
                 return True
         return False
     
-    def search(self, nums, target):
+    def search(self, row, target):
         left = 0
-        right = len(nums) - 1
+        right = len(row) - 1
 
         while left <= right:
             mid = left + (right - left) // 2
-            midV = nums[mid]
-            if midV == target: 
+            midV = row[mid]
+            if midV == target:
                 return True
             if midV > target:
                 right = mid - 1
